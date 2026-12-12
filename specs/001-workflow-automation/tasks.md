@@ -20,9 +20,9 @@
 
 ## Phase 3: User Story 1 — Flows home (P1)
 
-- [ ] T008 [US1] Flows list UI with search/filter and version status
-- [ ] T009 [US1] New flow → empty draft → open Designer shell
-- [ ] T010 [US1] Sidebar nav stubs: Runs, Approvals, Schedules, Connectors
+- [x] T008 [US1] Flows list UI with search/filter and version status
+- [x] T009 [US1] New flow → empty draft → open Designer shell
+- [x] T010 [US1] Sidebar nav stubs: Runs, Approvals, Schedules, Connectors
 
 ## Phase 4: User Story 2 — Linear process (P1)
 

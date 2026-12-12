@@ -26,9 +26,9 @@
 
 ## Phase 4: User Story 2 — Linear process (P1)
 
-- [ ] T011 [US2] IR schema for Manual, HTTP, Wait, End nodes
-- [ ] T012 [US2] Interpreter executes linear IR
-- [ ] T013 [US2] Publish gate: validate graph before immutable version (see `010`)
+- [x] T011 [US2] IR schema for Manual, HTTP, Wait, End nodes
+- [x] T012 [US2] Interpreter executes linear IR
+- [x] T013 [US2] Publish gate: validate graph before immutable version (see `010`)
 
 ## Phase 5: User Story 3 — Triggers (P2)
 

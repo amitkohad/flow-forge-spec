@@ -38,10 +38,10 @@ Feature folders follow Spec Kit: `spec.md` (required), plus `plan.md` / `tasks.m
 
 Start at [`specs/000-product-overview/spec.md`](specs/000-product-overview/spec.md) and [`.specify/memory/constitution.md`](.specify/memory/constitution.md).
 
-## Runtime language
+## Platform language
 
 - **Durable execution:** Temporal **Python** SDK — interpreter Workflow, Activities, Python sandbox (ADR 0004)  
-- **UI (separate):** Designer / app surfaces MAY use TypeScript/React; not the Worker runtime  
+- **Designer / product UI:** **Python + React** — FastAPI BFF/API + React SPA (not TypeScript/Node-only designer)  
 
 ## Research sources (encoded, not reinvented)
 

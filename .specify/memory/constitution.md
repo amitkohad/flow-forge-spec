@@ -11,8 +11,10 @@ Flowforge MUST build on Temporal Cloud (MVP) and platform-managed Workers via of
 ### II. Interpreter Workflow First
 MVP execution MUST use a single generic interpreter Workflow (e.g. `LcncFlow` / `FlowforgeFlow`) that runs versioned IR from published flow definitions. Connector side effects MUST run as Activities. Codegen MAY be added later; it MUST NOT block MVP.
 
-### II-a. Python Durable Runtime
-Platform Workers, the interpreter Workflow, and connector/sandbox Activities MUST use the **Temporal Python SDK**. Extensibility MVP custom snippets MUST prefer a **sandboxed Python** step (not JavaScript) unless a later ADR explicitly adds dual-language. Designer/BFF UI MAY use TypeScript/React; that presentation layer is separate from durable execution.
+### II-a. Python Platform Stack (Workers + Web)
+Platform Workers, the interpreter Workflow, and connector/sandbox Activities MUST use the **Temporal Python SDK**. Extensibility MVP custom snippets MUST prefer a **sandboxed Python** step (not JavaScript) unless a later ADR explicitly adds dual-language.
+
+The **Designer and product web UI MUST also be Python + React**: a Python web API (canonical MVP pattern: **FastAPI**) serving or coexisting with a **React** SPA for canvas, Flows home, Approvals, Schedules, and app-builder surfaces. Do **not** specify a TypeScript/Node-only designer backend. React component code may use JSX/TSX for the SPA, but the application server, BFF, and Workers remain Python (ADR 0004).
 
 ### III. Ten Capabilities Are First-Class
 Every roadmap and constitution-compliant feature MUST map to one or more of:
@@ -81,4 +83,4 @@ Platform audit (who published, who approved), org/project RBAC stubs, and run/op
 - All feature `plan.md` files MUST include a Constitution Check.  
 - Product decisions that contradict research docs (`architecture plan`, end-user flow, Figma) require an ADR under `adr/`.
 
-**Version**: 1.1.0 | **Ratified**: 2026-12-12 | **Last Amended**: 2026-12-12
+**Version**: 1.2.0 | **Ratified**: 2026-12-12 | **Last Amended**: 2026-12-12

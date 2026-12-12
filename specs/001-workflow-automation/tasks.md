@@ -5,14 +5,14 @@
 
 ## Phase 1: Setup
 
-- [ ] T001 Create app-repo project structure (Python BFF + `temporalio` worker, TypeScript/React frontend shells)
+- [ ] T001 Create app-repo project structure (FastAPI BFF + `temporalio` worker + React SPA shells)
 - [ ] T002 [P] Provision Temporal Cloud Namespace + API keys/mTLS
 - [ ] T003 [P] Postgres schema for Flow / FlowVersion
 
 ## Phase 2: Foundational
 
 - [ ] T004 Register Python interpreter Workflow + noop Activity on Worker (`temporalio`)
-- [ ] T005 BFF: create/list flows; save draft graph JSON (Python client start preferred)
+- [ ] T005 FastAPI BFF: create/list flows; save draft graph JSON; start Workflow via Python client
 - [ ] T006 Start Workflow with `TenantId`, `FlowId`, `FlowVersion` Search Attributes
 - [ ] T007 Fairness key = tenant on Workflow starts
 

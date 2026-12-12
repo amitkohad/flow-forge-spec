@@ -4,6 +4,7 @@
 **Created**: 2026-12-12  
 **Status**: Draft  
 **Capability**: #1 — **Near-term / Phase 1.5** (after workflow MVP); stub in MVP roadmap  
+**Stack**: FastAPI + React (same Python+React platform as Designer; ADR 0004)  
 
 ## Scope posture
 
@@ -19,7 +20,7 @@
 
 Builder creates an internal **Vendor intake** form screen that starts or feeds a Flowforge flow.
 
-**Why this priority**: Connects app UI to automation without custom React apps.
+**Why this priority**: Connects app UI to automation without a separate custom app stack (uses Flowforge FastAPI + React).
 
 **Independent Test**: Publish screen; end user submits form; Workflow starts or Update accepted.
 

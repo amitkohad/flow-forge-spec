@@ -8,8 +8,8 @@ Deliver Flows home + definition store + interpreter Worker skeleton so graphs be
 
 ## Technical Context
 
-**Language/Version**: Python 3.11+ Workers (Temporal Python SDK); platform BFF preferably Python; React/TypeScript designer UI  
-**Primary Dependencies**: `temporalio` Python SDK, Postgres (definitions), secret store  
+**Language/Version**: Python 3.11+ Workers (`temporalio`) + **FastAPI** BFF + **React** Designer SPA  
+**Primary Dependencies**: `temporalio`, FastAPI, React (Vite), Postgres (definitions), secret store  
 **Storage**: Postgres for Flow/FlowVersion; Temporal for execution state  
 **Testing**: pytest + Temporal Python SDK integration tests against Temporal Cloud/dev Namespace  
 **Target Platform**: Web SaaS + Python Worker fleet on Linux  
@@ -42,12 +42,12 @@ specs/001-workflow-automation/
 ### Source Code (future app repo — indicative)
 
 ```text
-backend/   # definition CRUD, start workflow BFF (Python preferred)
+backend/   # FastAPI BFF — definition CRUD, start Workflow, auth
 worker/    # Python interpreter Workflow + Activities (temporalio)
-frontend/  # Flows home, designer shell (TypeScript/React — UI only)
+frontend/  # React SPA — Flows home, Designer shell (served/proxied by FastAPI)
 ```
 
-**Structure Decision**: Specs-only repo; implementation in application repos later. Durable runtime = Python (ADR 0004).
+**Structure Decision**: Specs-only repo; implementation in application repos later. Full platform stack = Python Workers + FastAPI/React (ADR 0004).
 
 ## Complexity Tracking
 

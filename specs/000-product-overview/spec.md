@@ -7,7 +7,7 @@
 
 ## Summary
 
-Flowforge is a low-code / no-code platform for ops builders (persona: Priya Shah, Acme Ops). Builders design apps and durable workflows without writing Temporal SDK code. Runtime: Temporal Cloud + **platform Python Workers** (Temporal Python SDK); interpreter Workflow + connector Activities. Designer UI MAY be TypeScript/React; durable execution is Python (ADR 0004).
+Flowforge is a low-code / no-code platform for ops builders (persona: Priya Shah, Acme Ops). Builders design apps and durable workflows without writing Temporal SDK code. Runtime: Temporal Cloud + **platform Python Workers** (Temporal Python SDK); interpreter Workflow + connector Activities. **Designer and product UI: Python + React** (FastAPI + React SPA; ADR 0004).
 
 Primary UX chrome (Figma): charcoal shell, copper accent, IBM Plex Sans; workflow canvas uses light dotted grid.
 
@@ -92,7 +92,7 @@ Architecture and specs encode all ten capabilities with MVP vs later, without fo
 - Figma file `h5gLcqIZmtUozN2MtIUjOH` is UX source of truth for workflow screens.  
 - Vertical for first connectors is ops/approval + HTTP integrations.  
 - App builder (cap #1) follows workflow MVP chronologically but is specified now.  
-- Interpreter / Activities / sandbox use Temporal **Python** SDK (ADR 0004); designer UI may be TypeScript/React.
+- Interpreter / Activities / sandbox use Temporal **Python** SDK; Designer/web use **FastAPI + React** (ADR 0004). No TypeScript/Node-only designer backend.
 
 ## Non-Goals
 

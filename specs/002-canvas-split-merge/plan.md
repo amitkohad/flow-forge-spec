@@ -8,12 +8,12 @@ Implement dotted-grid designer interactions (edge `+`, Split, Merge select-mode,
 
 ## Technical Context
 
-**Language/Version**: React/TypeScript designer (UI); Python interpreter for join policies  
-**Primary Dependencies**: UI graph lib; Temporal Python SDK asyncio futures  
+**Language/Version**: React Designer SPA + FastAPI graph APIs; Python interpreter for join policies  
+**Primary Dependencies**: React graph lib (React Flow-class); FastAPI; Temporal Python SDK asyncio futures  
 **Storage**: Graph + JoinPolicy in FlowVersion IR (Postgres)  
-**Testing**: UI interaction tests; pytest interpreter unit tests per policy  
+**Testing**: React UI interaction tests; pytest interpreter unit tests per policy  
 **Target Platform**: Web  
-**Project Type**: web frontend + worker  
+**Project Type**: FastAPI + React frontend + Python worker  
 **Performance Goals**: Smooth pan/zoom for <200 nodes MVP  
 **Constraints**: Deterministic join wait; no I/O in Workflow  
 **Scale/Scope**: Cap parallel branches (e.g. ≤10) MVP  
@@ -33,7 +33,7 @@ specs/002-canvas-split-merge/
 └── tasks.md
 ```
 
-**Structure Decision**: Specs here; UI in TypeScript designer module; join policies executed in Python Worker interpreter (ADR 0004).
+**Structure Decision**: Specs here; canvas UI in React SPA under FastAPI; join policies executed in Python Worker interpreter (ADR 0004).
 
 ## Complexity Tracking
 

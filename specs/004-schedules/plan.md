@@ -8,8 +8,8 @@ UI + BFF wrapping Temporal Schedule APIs (Python client preferred) for cadence, 
 
 ## Technical Context
 
-**Language/Version**: Python Schedule client preferred; React Schedules UI  
-**Primary Dependencies**: Temporal Python SDK Schedule APIs  
+**Language/Version**: FastAPI + Temporal Python Schedule client; React Schedules UI  
+**Primary Dependencies**: Temporal Python SDK Schedule APIs; FastAPI  
 **Storage**: Optional platform mirror for UX list; Temporal is authority  
 **Testing**: Create/pause/trigger integration against Cloud  
 

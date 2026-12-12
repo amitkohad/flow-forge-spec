@@ -4,6 +4,7 @@
 **Created**: 2026-12-12  
 **Status**: Draft  
 **Capability**: #2 (canvas UX) — **MVP**  
+**Stack**: React Designer SPA + FastAPI graph APIs; join execution on Python Workers (ADR 0004)  
 **UX sources**: Figma; WorkflowCanvas build-mode reference video; end-user flow doc  
 
 ## User Scenarios & Testing *(mandatory)*

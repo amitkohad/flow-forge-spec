@@ -8,13 +8,13 @@ Phase after workflow core: screen/form builder whose actions invoke Temporal via
 
 ## Technical Context
 
-**Language/Version**: TypeScript/React app/runtime UI; flow actions via BFF → Temporal (Python Workers)  
-**Primary Dependencies**: UI builder kit; same BFF auth as Flows  
+**Language/Version**: FastAPI + React app builder (same stack as Designer)  
+**Primary Dependencies**: React UI builder kit; FastAPI auth shared with Flows; Temporal via Python Workers  
 **Storage**: App/Screen definitions in Postgres  
-**Project Type**: web  
+**Project Type**: FastAPI + React web  
 
 ## Constitution Check
 
 - [x] III Capability #1 first-class  
 - [x] I UI does not fork Temporal  
-- [x] II-a Durable execution remains Python; this feature is presentation  
+- [x] II-a Python + React web stack (FastAPI); durable execution on Python Workers  

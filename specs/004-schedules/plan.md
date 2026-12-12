@@ -4,11 +4,12 @@
 
 ## Summary
 
-UI + BFF wrapping Temporal Schedule APIs for cadence, overlap Skip, pause.
+UI + BFF wrapping Temporal Schedule APIs (Python client preferred) for cadence, overlap Skip, pause; scheduled starts hit Python Workers.
 
 ## Technical Context
 
-**Primary Dependencies**: Temporal Schedule client APIs  
+**Language/Version**: Python Schedule client preferred; React Schedules UI  
+**Primary Dependencies**: Temporal Python SDK Schedule APIs  
 **Storage**: Optional platform mirror for UX list; Temporal is authority  
 **Testing**: Create/pause/trigger integration against Cloud  
 
@@ -16,3 +17,4 @@ UI + BFF wrapping Temporal Schedule APIs for cadence, overlap Skip, pause.
 
 - [x] I Use Temporal Schedules; do not rebuild  
 - [x] V Pin flow_version on scheduled starts  
+- [x] II-a Python durable runtime  

@@ -6,7 +6,7 @@
 ## Phase 1: Setup
 
 - [x] T001 Create app-repo project structure (FastAPI BFF + `temporalio` worker + React SPA shells)
-- [ ] T002 [P] Provision Temporal Cloud Namespace + API keys/mTLS
+- [x] T002 [P] Provision Temporal Cloud Namespace + API keys/mTLS
 - [ ] T003 [P] Postgres schema for Flow / FlowVersion
 
 ## Phase 2: Foundational

@@ -11,13 +11,13 @@
 
 - [x] T003 Edge rendering with inline circular `+`
 - [x] T004 Insert Node popover (HTTP, Human approval, Split, Merge, Wait)
-- [ ] T005 IR serialization for Split/Merge/JoinPolicy
+- [x] T005 IR serialization for Split/Merge/JoinPolicy
 
 ## Phase 3: US1–US3 Chrome / Insert / Split
 
 - [x] T006 [US1] Pan/zoom dotted grid
 - [x] T007 [US2] Splice node on edge insert
-- [ ] T008 [US3] Split horizontal fan-out + PATH A/B/C pills
+- [x] T008 [US3] Split horizontal fan-out + PATH A/B/C pills
 
 ## Phase 4: US4 Merge select-mode
 

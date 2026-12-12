@@ -32,8 +32,8 @@
 
 ## Phase 5: User Story 3 — Triggers (P2)
 
-- [ ] T014 [US3] Manual Run now from UI
-- [ ] T015 [US3] Webhook trigger endpoint → StartWorkflow
+- [x] T014 [US3] Manual Run now from UI
+- [x] T015 [US3] Webhook trigger endpoint → StartWorkflow
 
 ## Phase 6: Polish
 

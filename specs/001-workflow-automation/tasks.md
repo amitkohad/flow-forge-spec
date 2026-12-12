@@ -11,10 +11,10 @@
 
 ## Phase 2: Foundational
 
-- [ ] T004 Register Python interpreter Workflow + noop Activity on Worker (`temporalio`)
-- [ ] T005 FastAPI BFF: create/list flows; save draft graph JSON; start Workflow via Python client
-- [ ] T006 Start Workflow with `TenantId`, `FlowId`, `FlowVersion` Search Attributes
-- [ ] T007 Fairness key = tenant on Workflow starts
+- [x] T004 Register Python interpreter Workflow + noop Activity on Worker (`temporalio`)
+- [x] T005 FastAPI BFF: create/list flows; save draft graph JSON; start Workflow via Python client
+- [x] T006 Start Workflow with `TenantId`, `FlowId`, `FlowVersion` Search Attributes
+- [x] T007 Fairness key = tenant on Workflow starts
 
 **Checkpoint**: Hello-world IR “HTTP then done” runs on Cloud via Python Worker
 

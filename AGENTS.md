@@ -22,3 +22,14 @@ This repository holds **GitHub Spec Kit** specifications for **Flowforge** (Temp
 ## Research anchors
 
 Product decisions come from architecture plan, end-user flow, Figma `h5gLcqIZmtUozN2MtIUjOH`, and ADRs herein—not from inventing contrary MVP scope.
+
+## Backlog delivery workflow
+
+When a backlog story is created or assigned for implementation:
+
+1. **Backlog → Ready:** Add technical implementation details (approach, Spec Kit / ADR touchpoints, acceptance checks, risks), then move the story to **Ready**.
+2. **Ready → In Progress:** Move to **In Progress** when implementation starts (branch / coding begins).
+3. **In Progress → Review:** When implementation is done, open a PR and move the story to **Review**.
+4. **Review → Done:** After review completes (approved / merged as appropriate), move the story to **Done**.
+
+Keep board state aligned with git and PR status. If the board tool cannot be updated from this agent, comment the intended transition and continue the PR work.

@@ -21,9 +21,9 @@
 
 ## Phase 4: US4 Merge select-mode
 
-- [ ] T009 [US4] SELECT NODES banner + dim/grey/highlight
-- [ ] T010 [US4] Route-to-Merge pink edge; orphan End cleanup; subtitle update
-- [ ] T011 [US4] STOP SELECTING NODES cancel
+- [x] T009 [US4] SELECT NODES banner + dim/grey/highlight
+- [x] T010 [US4] Route-to-Merge pink edge; orphan End cleanup; subtitle update
+- [x] T011 [US4] STOP SELECTING NODES cancel
 
 ## Phase 5: US5 Join policies
 

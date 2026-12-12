@@ -4,8 +4,8 @@
 
 ## Phase 1: Setup
 
-- [ ] T001 Designer canvas dotted-grid shell matching Figma Build mode
-- [ ] T002 [P] Node card component (title, subtitle, type badge, Dup/Del)
+- [x] T001 Designer canvas dotted-grid shell matching Figma Build mode
+- [x] T002 [P] Node card component (title, subtitle, type badge, Dup/Del)
 
 ## Phase 2: Foundational
 
@@ -15,7 +15,7 @@
 
 ## Phase 3: US1–US3 Chrome / Insert / Split
 
-- [ ] T006 [US1] Pan/zoom dotted grid
+- [x] T006 [US1] Pan/zoom dotted grid
 - [ ] T007 [US2] Splice node on edge insert
 - [ ] T008 [US3] Split horizontal fan-out + PATH A/B/C pills
 

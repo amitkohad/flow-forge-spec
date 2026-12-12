@@ -3,7 +3,7 @@
 **Feature Branch**: `010-publish-hosting`  
 **Created**: 2026-12-12  
 **Status**: Draft  
-**Capability**: #6 — **MVP publish + managed Workers**; BYO later  
+**Capability**: #6 — **MVP publish + managed Python Workers**; BYO later  
 
 ## User Scenarios & Testing *(mandatory)*
 
@@ -18,11 +18,11 @@
 
 ### User Story 2 - Managed hosting (Priority: P1)
 
-Platform hosts Workers talking to Temporal Cloud; builder does not operate Temporal Server.
+Platform hosts **Python** Workers (Temporal Python SDK) talking to Temporal Cloud; builder does not operate Temporal Server.
 
 **Acceptance Scenarios**:
 
-1. **Given** publish success, **When** Run now, **Then** platform Workers execute without user provisioning Temporal.
+1. **Given** publish success, **When** Run now, **Then** platform Python Workers execute without user provisioning Temporal.
 
 ### User Story 3 - Environments (Priority: P2)
 
@@ -41,7 +41,7 @@ Dev/Stage/Prod via Namespace or TQ prefix.
 
 - **FR-001**: Publish MUST create immutable content-hashed `flow_version`.  
 - **FR-002**: New runs MUST pin version via SA + memo.  
-- **FR-003**: MVP hosting MUST be platform-managed Workers + Temporal Cloud.  
+- **FR-003**: MVP hosting MUST be platform-managed **Python** Workers + Temporal Cloud (ADR 0004).  
 - **FR-004**: One-click/simplified publish UX per Figma Publish screen.
 
 ## Success Criteria

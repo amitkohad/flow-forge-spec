@@ -7,7 +7,7 @@
 
 ## Summary
 
-Flowforge is a low-code / no-code platform for ops builders (persona: Priya Shah, Acme Ops). Builders design apps and durable workflows without writing Temporal SDK code. Runtime: Temporal Cloud + platform Workers; interpreter Workflow + connector Activities.
+Flowforge is a low-code / no-code platform for ops builders (persona: Priya Shah, Acme Ops). Builders design apps and durable workflows without writing Temporal SDK code. Runtime: Temporal Cloud + **platform Python Workers** (Temporal Python SDK); interpreter Workflow + connector Activities. Designer UI MAY be TypeScript/React; durable execution is Python (ADR 0004).
 
 Primary UX chrome (Figma): charcoal shell, copper accent, IBM Plex Sans; workflow canvas uses light dotted grid.
 
@@ -20,11 +20,11 @@ See [docs/capability-map.md](../../docs/capability-map.md) and constitution §II
 | 1 | Visual application builders | Near-term after workflow core: screens/forms for internal tools | `006` |
 | 2 | Workflow & process automation | **MVP core** — canvas, joins, approvals, schedules, runs | `001`–`005` |
 | 3 | Data modeling & management | Stubs + connector-backed data | `007` |
-| 4 | Integrations & connectors | HTTP/Webhook/email/Slack/JS pack | `008` |
+| 4 | Integrations & connectors | HTTP/Webhook/email/Slack/Python sandbox pack | `008` |
 | 5 | Templates & pre-built components | Flow starter templates | `009` |
-| 6 | Deployment & hosting | One-click publish; managed hosting of Workers | `010` |
+| 6 | Deployment & hosting | One-click publish; managed Python Workers | `010` |
 | 7 | Collaboration & governance | RBAC v0 + version history | `011` |
-| 8 | Extensibility | JS sandbox step | `012` |
+| 8 | Extensibility | Python sandbox step | `012` |
 | 9 | Responsive & multi-channel | Responsive web internal tools | `013` |
 | 10 | Analytics & monitoring | Run Visibility + basic ops metrics | `014`, `005` |
 
@@ -65,7 +65,7 @@ Architecture and specs encode all ten capabilities with MVP vs later, without fo
 ### Functional Requirements
 
 - **FR-001**: Product MUST expose Flows, Designer, Publish, Runs, Approvals, Schedules as MVP workflow surfaces.  
-- **FR-002**: Runtime MUST use Temporal Cloud + platform Workers with interpreter Workflow (ADR 0001, 0002).  
+- **FR-002**: Runtime MUST use Temporal Cloud + platform **Python** Workers with interpreter Workflow (ADR 0001, 0002, 0004).  
 - **FR-003**: Specs MUST cover all ten capabilities with MVP vs later.  
 - **FR-004**: Brand name in docs is Flowforge; repo folder name remains `flow-froge-spec`.  
 - **FR-005**: Human approvals MUST use Temporal Updates by default.  
@@ -91,7 +91,8 @@ Architecture and specs encode all ten capabilities with MVP vs later, without fo
 
 - Figma file `h5gLcqIZmtUozN2MtIUjOH` is UX source of truth for workflow screens.  
 - Vertical for first connectors is ops/approval + HTTP integrations.  
-- App builder (cap #1) follows workflow MVP chronologically but is specified now.
+- App builder (cap #1) follows workflow MVP chronologically but is specified now.  
+- Interpreter / Activities / sandbox use Temporal **Python** SDK (ADR 0004); designer UI may be TypeScript/React.
 
 ## Non-Goals
 
@@ -103,9 +104,10 @@ Architecture and specs encode all ten capabilities with MVP vs later, without fo
 
 | Concept | Temporal |
 | --- | --- |
-| Flow run | Workflow Execution (interpreter) |
-| Step / connector | Activity |
-| Approval | Update |
+| Flow run | Workflow Execution (Python interpreter Worker) |
+| Step / connector | Python Activity |
+| Approval | Update (Python Workflow handler) |
 | Cron / nightly | Schedule |
 | Run list/search | Visibility + Search Attributes |
 | Progress panel | Query |
+| Custom snippet | Sandboxed Python Activity |

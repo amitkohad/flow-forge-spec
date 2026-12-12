@@ -4,10 +4,17 @@
 
 ## Summary
 
-MVP Activity pack + secrets + Connectors UI; later marketplace types.
+MVP Python Activity pack + secrets + Connectors UI; later marketplace types.
+
+## Technical Context
+
+**Language/Version**: Python 3.11+ (`temporalio` Activities)  
+**Primary Dependencies**: httpx/aiohttp (or equivalent), secret store client  
+**Testing**: pytest Activity tests with Temporal test environment  
 
 ## Constitution Check
 
 - [x] IV Side effects in Activities  
 - [x] V Versioned breaking changes  
 - [x] VII No secrets in Visibility  
+- [x] II-a Python durable runtime  

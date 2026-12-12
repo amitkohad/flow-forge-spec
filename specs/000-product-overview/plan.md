@@ -16,7 +16,7 @@ This specs repo bootstraps GitHub Spec Kit layout and encodes Flowforge’s ten 
 
 - [x] All ten capabilities mapped  
 - [x] Spec Kit layout (`.specify/`, `specs/NNN-*/`)  
-- [x] ADRs for interpreter, Cloud, tenancy  
+- [x] ADRs for interpreter, Cloud, tenancy, Python SDK  
 
 ## Project Structure
 

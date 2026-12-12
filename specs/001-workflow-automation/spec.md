@@ -54,7 +54,7 @@ Flows start via manual, webhook, or Schedule (detail in `004`).
 
 - **FR-001**: System MUST provide Flows home with search, filter, version status, New flow.  
 - **FR-002**: System MUST persist draft graphs and immutable published `flow_version` IR in platform DB.  
-- **FR-003**: Runtime MUST execute IR via one interpreter Workflow type on platform Workers.  
+- **FR-003**: Runtime MUST execute IR via one interpreter Workflow type on platform **Python** Workers (Temporal Python SDK).  
 - **FR-004**: Core nodes MVP: Manual start, HTTP, Wait/delay, Human approval, Split, Merge, End; if/else and bounded loops as Core.  
 - **FR-005**: System MUST NOT fork Temporal Server to add automation features.  
 - **FR-006**: Error handling MUST expose retry presets (none/standard/aggressive) and catch → compensate paths as Core.
@@ -72,7 +72,8 @@ Flows start via manual, webhook, or Schedule (detail in `004`).
 ## Assumptions
 
 - Interpreter over codegen (ADR 0001).  
-- Temporal Cloud (ADR 0002).
+- Temporal Cloud (ADR 0002).  
+- Temporal Python SDK for Workers (ADR 0004).
 
 ## Non-Goals (MVP)
 

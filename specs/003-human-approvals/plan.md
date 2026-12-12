@@ -8,8 +8,8 @@ Wire Human approval nodes to Temporal Updates; build Approvals inbox UX and audi
 
 ## Technical Context
 
-**Language/Version**: Same as platform stack  
-**Primary Dependencies**: Temporal Update APIs; platform task table  
+**Language/Version**: Python Worker Update handlers; BFF preferably Python; React Approvals UI  
+**Primary Dependencies**: Temporal Python SDK Updates; platform task table  
 **Storage**: Inbox/audit in Postgres; wait state in Workflow history  
 **Testing**: Update acceptance/rejection integration tests  
 **Target Platform**: Web  

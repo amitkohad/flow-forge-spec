@@ -11,7 +11,8 @@ This repository holds **GitHub Spec Kit** specifications for **Flowforge** (Temp
 3. Do not replace Spec Kit structure with Rolevia-only trees; ADRs/acceptance depth may follow `amitkohad/rolevia_specs` patterns.  
 4. Brand name: **Flowforge**. Repo name spelling `flow-froge-spec` stays.  
 5. Do not invent Temporal forks or Namespace-per-tenant as MVP defaults.  
-6. Every one of the ten capabilities must remain represented under `specs/` + `docs/capability-map.md`.
+6. Every one of the ten capabilities must remain represented under `specs/` + `docs/capability-map.md`.  
+7. Durable runtime is **Python** (Temporal Python SDK). Do not switch Workers/Activities/sandbox to JS/TS/Go without a new ADR. UI may still be TypeScript/React.
 
 ## Commands
 

@@ -38,11 +38,17 @@ Feature folders follow Spec Kit: `spec.md` (required), plus `plan.md` / `tasks.m
 
 Start at [`specs/000-product-overview/spec.md`](specs/000-product-overview/spec.md) and [`.specify/memory/constitution.md`](.specify/memory/constitution.md).
 
+## Runtime language
+
+- **Durable execution:** Temporal **Python** SDK — interpreter Workflow, Activities, Python sandbox (ADR 0004)  
+- **UI (separate):** Designer / app surfaces MAY use TypeScript/React; not the Worker runtime  
+
 ## Research sources (encoded, not reinvented)
 
 - Architecture plan: Temporal Cloud + platform Workers; interpreter Workflow; Fairness/TQ tenancy  
 - End-user flow + Figma: Flows home, Designer (dotted grid, edge `+`, Split/Merge), Publish, Run detail, Approvals, Schedules  
 - Join policies: Wait all / Wait any / N of M / Fail fast / Ignore failures / timeouts  
+- Language decision: Python Workers + sandbox (ADR 0004)  
 
 ## Spec Kit usage
 

@@ -11,6 +11,9 @@ Flowforge MUST build on Temporal Cloud (MVP) and platform-managed Workers via of
 ### II. Interpreter Workflow First
 MVP execution MUST use a single generic interpreter Workflow (e.g. `LcncFlow` / `FlowforgeFlow`) that runs versioned IR from published flow definitions. Connector side effects MUST run as Activities. Codegen MAY be added later; it MUST NOT block MVP.
 
+### II-a. Python Durable Runtime
+Platform Workers, the interpreter Workflow, and connector/sandbox Activities MUST use the **Temporal Python SDK**. Extensibility MVP custom snippets MUST prefer a **sandboxed Python** step (not JavaScript) unless a later ADR explicitly adds dual-language. Designer/BFF UI MAY use TypeScript/React; that presentation layer is separate from durable execution.
+
 ### III. Ten Capabilities Are First-Class
 Every roadmap and constitution-compliant feature MUST map to one or more of:
 
@@ -55,11 +58,11 @@ Platform audit (who published, who approved), org/project RBAC stubs, and run/op
 | 1 | Visual app builders | Screens/forms for internal tools (stub/near-term after workflow MVP) | Full dashboards, mobile layout studio |
 | 2 | Workflow automation | Designer canvas, Split/Merge joins, Update approvals, Schedules, Runs | Nexus, codegen, advanced Schedule policies |
 | 3 | Data modeling | Entity/table stubs + connector-backed data | Built-in DB, relationships, views without SQL |
-| 4 | Integrations | HTTP, Webhook, email/Slack, JS step | CRM/ERP/payments marketplace |
+| 4 | Integrations | HTTP, Webhook, email/Slack, Python sandbox step | CRM/ERP/payments marketplace |
 | 5 | Templates | Starter flow templates (approval, sync) | App packs: auth, carts, CRM kits |
-| 6 | Deploy/hosting | One-click publish of flow versions to env; managed Workers | Customer-hosted Workers, BYO Temporal |
+| 6 | Deploy/hosting | One-click publish of flow versions to env; managed Python Workers | Customer-hosted Workers, BYO Temporal |
 | 7 | Collaboration/governance | Version history, editor/publisher/operator RBAC v0 | Commenting, enterprise audit/compliance packs |
-| 8 | Extensibility | JS sandbox step (low-code) | Plugin SDK, custom Activities |
+| 8 | Extensibility | Python sandbox step (low-code) | Plugin SDK, custom Python Activities |
 | 9 | Multi-channel | Responsive web internal tools | Mobile/PWA/shared design targets |
 | 10 | Analytics/monitoring | Run browser + Temporal Visibility; basic fail rates | Product usage analytics, SLA warehouse |
 
@@ -78,4 +81,4 @@ Platform audit (who published, who approved), org/project RBAC stubs, and run/op
 - All feature `plan.md` files MUST include a Constitution Check.  
 - Product decisions that contradict research docs (`architecture plan`, end-user flow, Figma) require an ADR under `adr/`.
 
-**Version**: 1.0.0 | **Ratified**: 2026-12-12 | **Last Amended**: 2026-12-12
+**Version**: 1.1.0 | **Ratified**: 2026-12-12 | **Last Amended**: 2026-12-12

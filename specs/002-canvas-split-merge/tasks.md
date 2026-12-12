@@ -27,14 +27,14 @@
 
 ## Phase 5: US5 Join policies
 
-- [ ] T012 [US5] Merge inspector UI for all policies + timeouts
-- [ ] T013 [US5] Interpreter: Wait all
-- [ ] T014 [US5] Interpreter: Wait any / first success
-- [ ] T015 [US5] Interpreter: N of M
-- [ ] T016 [US5] Interpreter: Fail fast + Ignore failures
-- [ ] T017 [US5] Per-branch + overall join timeouts
+- [x] T012 [US5] Merge inspector UI for all policies + timeouts
+- [x] T013 [US5] Interpreter: Wait all
+- [x] T014 [US5] Interpreter: Wait any / first success
+- [x] T015 [US5] Interpreter: N of M
+- [x] T016 [US5] Interpreter: Fail fast + Ignore failures
+- [x] T017 [US5] Per-branch + overall join timeouts
 
 ## Phase 6: Polish
 
-- [ ] T018 Policy matrix automated tests
-- [ ] T019 Publish validation for illegal Merge graphs
+- [x] T018 Policy matrix automated tests
+- [x] T019 Publish validation for illegal Merge graphs
